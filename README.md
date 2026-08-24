@@ -57,6 +57,8 @@ Series of notebooks walking through different Seaborn chart types with real data
 |---|---|
 | [Polars Data Types](polars/Polars%20Data%20Types.ipynb) | Understanding Polars' type system — Numeric, String, Temporal, Nested |
 | [Polars vs Pandas Comparison](polars/Polars%20vs%20Pandas%20Comparison.ipynb) | Side-by-side code comparison: filtering, groupby, joins, performance |
+| [Polars Deduplication Strategies](polars/Polars%20Deduplication%20Strategies.ipynb) | Basic unique extraction, expression masking, latest-record patterns, and streaming out-of-core deduplication |
+| [DuckDB and Polars Deduplication](polars/DuckDB%20and%20Polars%20Deduplication.ipynb) | DuckDB `QUALIFY` & `ARG_MAX`, zero-copy Arrow sharing with Polars, sliding window debouncing |
 
 ---
 
@@ -65,12 +67,13 @@ Series of notebooks walking through different Seaborn chart types with real data
 | Notebook | Description |
 |---|---|
 | [Ensemble Models Guide](machine-learning/Ensemble%20Models%20Guide.ipynb) | Decision Trees, Random Forests, XGBoost — practical implementation pipeline |
+| [Ensemble Models Practical Pipeline](machine-learning/Ensemble%20Models%20Practical%20Pipeline.ipynb) | End-to-end ML pipeline with `ColumnTransformer`, XGBoost, and Streamlit web app deployment |
 
 ---
 
 ## 🔗 Related Links
 
-- 📝 **Blog**: [data-patterns.netlify.app](https://data-patterns.netlify.app)
+- 📝 **Blog**: [data-patterns](https://data.doubleespresso.work/)
 - 🐍 **Open any notebook in Google Colab**: Click a notebook above → use the Colab badge or copy the raw URL into [colab.research.google.com](https://colab.research.google.com)
 
 ---
@@ -80,6 +83,6 @@ Series of notebooks walking through different Seaborn chart types with real data
 ```bash
 git clone https://github.com/aakashkh/Sample-Jupyter-Notebooks.git
 cd Sample-Jupyter-Notebooks
-pip install jupyter pandas numpy seaborn polars scikit-learn xgboost
+pip install jupyter pandas numpy seaborn polars duckdb scikit-learn xgboost streamlit
 jupyter notebook
 ```
